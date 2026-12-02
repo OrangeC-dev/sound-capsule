@@ -755,7 +755,7 @@ function renderExploreWorld() {
   memorySection.classList.remove("is-explore-list");
   memorySection.classList.remove("is-map-collection");
 
-  memoryTitle.innerHTML = 'World<span class="explore-world-period" aria-hidden="true">.</span>';
+  memoryTitle.textContent = "Explore";
   memorySubtitle.textContent = "A growing collection of places, preserved through sound.";
 
   const searchInput = document.getElementById("explore-search");
